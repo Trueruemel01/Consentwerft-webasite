@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" role="img" aria-label="ConsentWerft Moai">
+  <path d="M60 6 L76 12 L88 30 L95 56 L97 84 L93 110 L87 132 L77 148 L60 156 L43 148 L33 132 L27 110 L23 84 L25 56 L32 30 L44 12 Z" fill="#7E2D96"/>
+  <path d="M60 6 L44 12 L32 30 L25 56 L23 84 L27 110 L33 132 L43 148 L60 156 Z" fill="#5E1F72"/>
+  <path d="M60 6 L76 12 L88 30 L95 56 L97 84 L93 110 L87 132 L77 148 L60 156 L60 120 L68 104 L70 66 L62 40 Z" fill="#A465BC" opacity=".55"/>
+  <path d="M29 52 L91 52 L92 66 L28 66 Z" fill="#5E1F72"/>
+  <path d="M29 66 L60 66 L60 72 L30 74 Z" fill="#3D1049" opacity=".55"/>
+  <path d="M34 72 L54 72 L54 80 L35 80 Z" fill="#2A0B33"/>
+  <path d="M66 72 L86 72 L85 80 L66 80 Z" fill="#2A0B33"/>
+  <path d="M55 62 L65 62 L69 108 L74 120 L60 125 L46 120 L51 108 Z" fill="#A465BC"/>
+  <path d="M55 62 L60 62 L60 125 L46 120 L51 108 Z" fill="#7E2D96"/>
+  <path d="M52 118 L68 118 L70 124 L50 124 Z" fill="#3D1049"/>
+  <path d="M44 130 L76 130 L78 137 L42 137 Z" fill="#5E1F72"/>
+  <path d="M44 137 L78 137 L76 141 L46 141 Z" fill="#3D1049" opacity=".5"/>
+  <path d="M47 144 L73 144 L60 152 Z" fill="#5E1F72" opacity=".45"/>
+  <path d="M25 70 L31 68 L31 116 L25 112 Z" fill="#5E1F72"/>
+  <path d="M95 70 L89 68 L89 116 L95 112 Z" fill="#5E1F72"/>
+</svg>
